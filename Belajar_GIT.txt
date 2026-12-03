@@ -1,8 +1,6 @@
 Belajar GIT & GITHUB
  -Belajar Git sampek bisa
  -Belajar WebDev
- -Belajar Front End
- -Belajar Backend
  -Full Stack
  -S2 di MTI
  -Kerja WFH
