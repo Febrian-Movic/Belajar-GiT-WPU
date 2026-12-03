@@ -3,4 +3,6 @@ Belajar GIT & GITHUB
  -Belajar WebDev
  -Belajar Front End
  -Belajar Backend
- -Full Stack aminn
+ -Full Stack
+ -S2 di MTI
+ -Kerja WFH
