@@ -1,6 +1,8 @@
 Rencana Belajat Target 2-3 Bulan
 -Belajar Bootstrap 5
--Belajar JavaScrip
+-Belajar JavaScript
+ *Framework JavaScript
+  -Veu
 -Belajar TellwindCss
 -Belajar DB Data Base
  *Xampp
