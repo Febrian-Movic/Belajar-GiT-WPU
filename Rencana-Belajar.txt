@@ -8,3 +8,4 @@ Rencana Belajat Target 2-3 Bulan
 -Belajar DB Data Base
 -Framework PHP
  * Laravel
+-Belajar Py
