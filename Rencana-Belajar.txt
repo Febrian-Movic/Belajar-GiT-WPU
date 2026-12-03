@@ -4,8 +4,6 @@ Rencana Belajat Target 2-3 Bulan
  *Framework JavaScript
   -Veu
 -Belajar TellwindCss
--Belajar NPM
 -Belajar DB Data Base
--Framework PHP
- * Laravel
--Belajar Py
+ *Xampp
+ *Laragon
